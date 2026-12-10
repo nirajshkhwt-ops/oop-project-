@@ -63,5 +63,3 @@ Niraj Kanwar Shekhawat
 RTU Roll No: 25EACCS208
 B.Tech CSE , II Year - III Semester
 
-
-**## Sample output**
